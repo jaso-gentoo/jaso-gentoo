@@ -19,4 +19,4 @@
 - Shell: Fish
 
 ### Current projects
-- [kute-code](https://github.com/YOUR_USERNAME/kute-code)
+- [kute](https://github.com/jaso-gentoo/kute)
