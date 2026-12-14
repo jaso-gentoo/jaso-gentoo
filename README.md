@@ -33,4 +33,6 @@
 
 ![Top languages](https://github-stats-extended.vercel.app/api/top-langs?username=jaso-gentoo&layout=donut&theme=catppuccin_mocha&hide_border=true)
 
+![Streak](https://streak-stats.demolab.com?user=jaso-gentoo&theme=catppuccin-mocha&hide_border=true)
+
 </div>
