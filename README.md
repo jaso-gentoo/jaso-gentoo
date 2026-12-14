@@ -29,8 +29,8 @@
 
 <div align="center">
 
-![GitHub stats](https://github-stats-extended.vercel.app/api?username=jaso-gentoo&show_icons=true&theme=transparent)
+![GitHub stats](https://github-stats-extended.vercel.app/api?username=jaso-gentoo&show_icons=true&theme=catppuccin_mocha&hide_border=true)
 
-![Top languages](https://github-stats-extended.vercel.app/api/top-langs?username=jaso-gentoo&layout=compact&theme=transparent)
+![Top languages](https://github-stats-extended.vercel.app/api/top-langs?username=jaso-gentoo&layout=donut&theme=catppuccin_mocha&hide_border=true)
 
 </div>
