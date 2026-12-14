@@ -12,6 +12,10 @@
 
 </div>
 
+### What I do
+- Full-stack development
+- Coming up with ideas and designing the logic behind them
+
 ### Environment
 - OS: Gentoo Linux / Exherbo
 - Init: OpenRC
@@ -20,3 +24,13 @@
 
 ### Current projects
 - [kute](https://github.com/jaso-gentoo/kute)
+
+### Stats
+
+<div align="center">
+
+![GitHub stats](https://github-stats-extended.vercel.app/api?username=jaso-gentoo&show_icons=true&theme=transparent)
+
+![Top languages](https://github-stats-extended.vercel.app/api/top-langs?username=jaso-gentoo&layout=compact&theme=transparent)
+
+</div>
