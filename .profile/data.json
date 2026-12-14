@@ -1,0 +1,233 @@
+{
+ "key": "d027ae22",
+ "stars": 5,
+ "contributions": 297,
+ "repos": 9,
+ "followers": 1,
+ "languages": [
+  [
+   "QML",
+   453815
+  ],
+  [
+   "C++",
+   207205
+  ],
+  [
+   "JavaScript",
+   151557
+  ],
+  [
+   "HTML",
+   140929
+  ],
+  [
+   "CSS",
+   120497
+  ],
+  [
+   "CMake",
+   4280
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 30,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 2,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 3,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 4,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 5,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 1,
+    "day": 6,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 7,
+    "today": false
+   },
+   {
+    "c": 12,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 8,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 16,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 11,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 12,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 6,
+    "day": 14,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 1,
+  "longest": 6
+ },
+ "pins": [
+  {
+   "name": "kute",
+   "url": "https://github.com/jaso-gentoo/kute",
+   "text": "",
+   "fork": false,
+   "stars": 3,
+   "language": "QML",
+   "topics": []
+  },
+  {
+   "name": "FloraNight",
+   "url": "https://github.com/jaso-gentoo/FloraNight",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "CSS",
+   "topics": []
+  }
+ ],
+ "all": [
+  {
+   "name": "kute",
+   "url": "https://github.com/jaso-gentoo/kute",
+   "text": "",
+   "fork": false,
+   "stars": 3,
+   "language": "QML",
+   "topics": []
+  },
+  {
+   "name": "kute-old",
+   "url": "https://github.com/jaso-gentoo/kute-old",
+   "text": "",
+   "fork": false,
+   "stars": 2,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "jaso-gentoo",
+   "url": "https://github.com/jaso-gentoo/jaso-gentoo",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "FloraNight",
+   "url": "https://github.com/jaso-gentoo/FloraNight",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "CSS",
+   "topics": []
+  },
+  {
+   "name": "maldenia-gentoo-archive",
+   "url": "https://github.com/jaso-gentoo/maldenia-gentoo-archive",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "gon-e2",
+   "url": "https://github.com/jaso-gentoo/gon-e2",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "maldenia-constitution",
+   "url": "https://github.com/jaso-gentoo/maldenia-constitution",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "Bio",
+   "url": "https://github.com/jaso-gentoo/Bio",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "jaso-dots-wallpapers",
+   "url": "https://github.com/jaso-gentoo/jaso-dots-wallpapers",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  }
+ ]
+}
