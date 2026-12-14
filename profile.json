@@ -1,0 +1,173 @@
+{
+  "version": 1,
+  "login": "jaso-gentoo",
+  "seed": "#2A1C2D",
+  "seedFromAvatar": true,
+  "scheme": "tonalSpot",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "about",
+    "stack",
+    "projects",
+    "stats",
+    "streak",
+    "wave",
+    "buttons",
+    "socials"
+  ],
+  "hidden": [
+    "socials"
+  ],
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "Jaso #portage",
+    "subtitle": "Linux enthusiast | Open-source enthusiast | Technology explorer",
+    "typing": true,
+    "avatarShape": "pill",
+    "chips": [
+      {
+        "icon": "location_on",
+        "label": "Poland, Krakow"
+      },
+      {
+        "icon": "code",
+        "label": "C++ · QML · JS"
+      },
+      {
+        "icon": "desktop_windows",
+        "label": "Gentoo · Exherbo"
+      }
+    ]
+  },
+  "about": {
+    "title": "About me",
+    "items": [
+      {
+        "icon": "person",
+        "label": "Full-stack developer"
+      },
+      {
+        "icon": "code",
+        "label": "I coming up with ideas and designing the logic behind them"
+      },
+      {
+        "icon": "favorite",
+        "label": "Mostly gentoo linux user"
+      }
+    ]
+  },
+  "stack": {
+    "title": "Tech stack",
+    "groups": [
+      {
+        "title": "Main",
+        "items": [
+          {
+            "icon": "brand:cplusplus",
+            "label": "C++"
+          },
+          {
+            "icon": "brand:qt",
+            "label": "QML"
+          },
+          {
+            "icon": "brand:javascript",
+            "label": "JS"
+          }
+        ]
+      },
+      {
+        "title": "Tools",
+        "items": [
+          {
+            "icon": "brand:git",
+            "label": "Git"
+          },
+          {
+            "icon": "brand:githubactions",
+            "label": "GitHub Actions"
+          },
+          {
+            "icon": "brand:neovim",
+            "label": "NeoVim"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "manual",
+    "repos": [
+      "kute",
+      "FloraNight"
+    ],
+    "overrides": {
+      "kute": {
+        "text": "A simple, native music player built around your library.",
+        "shape": "cookie"
+      },
+      "FloraNight": {
+        "text": "FloraNight website"
+      },
+      "jaso-gentoo": {
+        "text": "readme"
+      }
+    },
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "brand:telegram",
+        "url": "https://t.me/"
+      },
+      {
+        "icon": "brand:discord",
+        "url": "https://discord.com/"
+      },
+      {
+        "icon": "brand:x",
+        "url": "https://x.com/"
+      }
+    ],
+    "variant": "chip",
+    "fill": "outlined",
+    "card": true
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "language",
+        "label": "My website",
+        "url": "https://jaso-gentoo.github.io/kute",
+        "style": "filled"
+      },
+      {
+        "icon": "book_2",
+        "label": "All repositories",
+        "url": "",
+        "style": "tonal"
+      }
+    ]
+  }
+}

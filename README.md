@@ -1,38 +1,21 @@
-# Hello ^^
-
 <div align="center">
 
-  **Linux enthusiast | Open-source enthusiast | Technology explorer**
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Hi, I&#x27;m Jaso #portage"></picture>
 
-  <br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="About me"></picture>
 
-  <blockquote>
-    <i>"Experimenting with technology, building things and figuring out how everything works."</i>
-  </blockquote>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
-</div>
+<a href="https://github.com/jaso-gentoo/kute"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-kute-dark.svg"><img src="assets/project-kute-light.svg" width="49%" alt="kute"></picture></a>&nbsp;<a href="https://github.com/jaso-gentoo/FloraNight"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-floranight-dark.svg"><img src="assets/project-floranight-light.svg" width="49%" alt="FloraNight"></picture></a>
 
-### What I do
-- Full-stack development
-- Coming up with ideas and designing the logic behind them
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
-### Environment
-- OS: Gentoo Linux / Exherbo
-- Init: OpenRC
-- WM: Hyprland
-- Shell: Fish
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Streak"></picture>
 
-### Current projects
-- [kute](https://github.com/jaso-gentoo/kute)
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg"><img src="assets/wave-light.svg" width="100%" alt=""></picture>
 
-### Stats
+<a href="https://jaso-gentoo.github.io/kute"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-1-dark.svg"><img src="assets/button-1-light.svg" width="auto" alt="My website"></picture></a>&nbsp;&nbsp;<a href="https://github.com/jaso-gentoo?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-2-dark.svg"><img src="assets/button-2-light.svg" width="auto" alt="All repositories"></picture></a>
 
-<div align="center">
-
-![GitHub stats](https://github-stats-extended.vercel.app/api?username=jaso-gentoo&show_icons=true&theme=catppuccin_mocha&hide_border=true)
-
-![Top languages](https://github-stats-extended.vercel.app/api/top-langs?username=jaso-gentoo&layout=donut&theme=catppuccin_mocha&hide_border=true)
-
-![Streak](https://streak-stats.demolab.com?user=jaso-gentoo&theme=catppuccin-mocha&hide_border=true)
+<a href="https://metawka.github.io/expressive-profile/?from=jaso-gentoo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="auto" alt="Made with Expressive Profile"></picture></a>
 
 </div>
