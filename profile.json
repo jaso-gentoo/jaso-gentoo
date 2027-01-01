@@ -1,25 +1,24 @@
 {
   "version": 1,
   "login": "jaso-gentoo",
-  "seed": "#2A1C2D",
+  "seed": "#2C2D33",
   "seedFromAvatar": false,
   "scheme": "tonalSpot",
   "motion": true,
   "iconFill": true,
   "order": [
     "hero",
+    "socials",
     "about",
     "stack",
     "projects",
     "stats",
     "streak",
     "wave",
-    "buttons",
-    "socials"
+    "buttons"
   ],
   "hidden": [
-    "socials",
-    "buttons"
+    "socials"
   ],
   "hero": {
     "greeting": "Hi, I'm",
